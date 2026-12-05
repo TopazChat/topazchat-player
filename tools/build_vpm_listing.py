@@ -170,20 +170,23 @@ def collect_from_github(repo: str) -> dict:
                 name = asset.get("name") or ""
                 if not ZIP_NAME_RE.match(name):
                     continue
-                asset_id = asset.get("id")
                 url = asset.get("browser_download_url")
-                if not asset_id or not url:
-                    raise SystemExit(f"Release {tag} のアセット {name} に id または url がありません")
+                if not url:
+                    raise SystemExit(f"Release {tag} のアセット {name} に url がありません")
                 dest = tmp_dir / name
-                # 非公開リポジトリでも取れるよう、アセット API で落とす
+                # 非公開リポジトリでも取れるよう、gh release download で落とす
                 run_gh(
                     [
-                        "api",
-                        "-H",
-                        "Accept: application/octet-stream",
-                        f"repos/{repo}/releases/assets/{asset_id}",
-                        "--output",
-                        str(dest),
+                        "release",
+                        "download",
+                        str(tag),
+                        "-R",
+                        repo,
+                        "-p",
+                        name,
+                        "-D",
+                        str(tmp_dir),
+                        "--clobber",
                     ]
                 )
                 if not dest.is_file() or dest.stat().st_size == 0:

@@ -1,0 +1,17 @@
+{
+  "_comment": "Booth unitypackage layout (lilToon 1.7.3 style): VPM files go under the 3.3.1 Assets folder. Runtime/ is flattened into the root. assetsRootGuid is the 3.3.1 folder GUID for the unitypackage root, not a VCC legacyFolders entry. Used by build_unitypackage.py and generate_legacy_files.py.",
+  "package": "chat.topaz.player",
+  "assetsRoot": "Assets/TopazChat Player VRCSDK3",
+  "assetsRootGuid": "aed6a5fec4a4a3b4bad8b023889ca599",
+  "flatten": [
+    "Runtime"
+  ],
+  "legacyExtras": {
+    "Assets/TopazChat Player VRCSDK3/Scripts/AudioOutputTunnel.asset": "50d9616f3a8d78d438a7bf827c02ac78",
+    "Assets/TopazChat Player VRCSDK3/Scripts/AudioOutputTunnel.cs": "d8f6e84a10a81084d9af419bb1544adc",
+    "Assets/TopazChat Player VRCSDK3/Animations/OneFrameDummy.anim": "a61a02797bb74354e963ca750f471bf9",
+    "Assets/TopazChat Player VRCSDK3/Animations/Resync.anim": "05bc1a4dd5ed34e498d47abdd885c11e",
+    "Assets/TopazChat Player VRCSDK3/Animations/TopazPlayerController.controller": "96b5124a1cb1cd541aa18554a5290cb2",
+    "Assets/TopazChat Player VRCSDK3/UdonGraphs/TopazChatPlayer.asset": "62233925499511f4aaf41fb5008daede"
+  }
+}

@@ -1,0 +1,8 @@
+# Default
+* text=auto eol=lf
+
+# Keep released 3.3.1 package assets byte-for-byte (GUIDs and original line endings)
+Packages/chat.topaz.player/Runtime/** -text
+Packages/chat.topaz.player/README.md -text
+Packages/chat.topaz.player/**/*.meta -text
+Packages/chat.topaz.player/SPONSORS.txt -text

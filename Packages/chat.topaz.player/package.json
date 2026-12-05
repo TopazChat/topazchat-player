@@ -1,0 +1,49 @@
+{
+  "name": "chat.topaz.player",
+  "displayName": "TopazChat Player",
+  "version": "3.4.0",
+  "unity": "2022.3",
+  "description": "TopazChat の音声・映像を VRChat ワールドで視聴するためのプレイヤー（VPM 版）。",
+  "license": "MIT",
+  "author": {
+    "name": "よしたか (Yoshitaka)",
+    "email": "tyounan.moti@gmail.com",
+    "url": "https://x.com/TyounanMOTI"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.10.0"
+  },
+  "legacyFiles": {
+    "Assets\\TopazChat Player VRCSDK3\\Animations\\OneFrameDummy.anim": "a61a02797bb74354e963ca750f471bf9",
+    "Assets\\TopazChat Player VRCSDK3\\Animations\\Resync.anim": "05bc1a4dd5ed34e498d47abdd885c11e",
+    "Assets\\TopazChat Player VRCSDK3\\Animations\\TopazPlayerController.controller": "96b5124a1cb1cd541aa18554a5290cb2",
+    "Assets\\TopazChat Player VRCSDK3\\CHANGELOG.md": "c7680fa126f2039164f7aca485c858d8",
+    "Assets\\TopazChat Player VRCSDK3\\LICENSE": "3e148e80d159efc55bcd45bc12d096e0",
+    "Assets\\TopazChat Player VRCSDK3\\Materials\\Movie.mat": "ce6db15532449b54baf516f4bc31851e",
+    "Assets\\TopazChat Player VRCSDK3\\package.json": "2a98a3f1b5b639701889a2ba89e54660",
+    "Assets\\TopazChat Player VRCSDK3\\Prefabs\\TopazChat Player + Reverb Filter.prefab": "a45d1a48ab5b33a4cb4513c896517f1c",
+    "Assets\\TopazChat Player VRCSDK3\\Prefabs\\TopazChat Player 2D + Reverb Filter.prefab": "73feb78686daf3948b705ca48a5d132f",
+    "Assets\\TopazChat Player VRCSDK3\\Prefabs\\TopazChat Player 2D.prefab": "095e4fd8c426afa43b168af78c894ff2",
+    "Assets\\TopazChat Player VRCSDK3\\Prefabs\\TopazChat Player.prefab": "a0d29622c03c88b42a916f56872d326e",
+    "Assets\\TopazChat Player VRCSDK3\\README.md": "ac68ade3986d8d549a1d1ba6323dd4a5",
+    "Assets\\TopazChat Player VRCSDK3\\Samples\\TopazChat Player + Reverb Filter.unity": "993eecd8e49b46c08598de4332a015ff",
+    "Assets\\TopazChat Player VRCSDK3\\Samples\\TopazChat Player.unity": "c5bee2e248454d2cbc41bd65a19bc895",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\AudioOutputTunnel.asset": "50d9616f3a8d78d438a7bf827c02ac78",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\AudioOutputTunnel.cs": "d8f6e84a10a81084d9af419bb1544adc",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazAudioRelay.asset": "51775f6d2abb41a438f72b4705f220fe",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazAudioRelay.cs": "d51af6e890a3427488d27f87917eec5c",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazAudioRouter.asset": "9e55df576e701854e8e1682027e73e5c",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazAudioRouter.cs": "ea9073b8aabe45d9a8c914aaa0a567c1",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazChatPlayer.asset": "a92af41b886c4990b9884515bf5aa999",
+    "Assets\\TopazChat Player VRCSDK3\\Scripts\\TopazChatPlayer.cs": "e264638a817c4eeb9d079587f77942bc",
+    "Assets\\TopazChat Player VRCSDK3\\Shaders\\GammaCorrectedUnlitTexture.shader": "7057c2a19dec91f49b9073eb8724c326",
+    "Assets\\TopazChat Player VRCSDK3\\SPONSORS.txt": "b8f168ca5f7a6b485875a400d0c1cc30",
+    "Assets\\TopazChat Player VRCSDK3\\TopazChat.Player.asmdef": "d5a06c3658874422b7dd069c67c799fd",
+    "Assets\\TopazChat Player VRCSDK3\\TopazChat.Player.UdonSharp.asset": "8cbb7e1de5511e9439127d7b390ab806",
+    "Assets\\TopazChat Player VRCSDK3\\UdonGraphs\\TopazChatPlayer.asset": "62233925499511f4aaf41fb5008daede"
+  },
+  "url": "https://github.com/TopazChat/topazchat-player/releases/download/3.4.0/chat.topaz.player-3.4.0.zip",
+  "changelogUrl": "https://github.com/TopazChat/topazchat-player#変更履歴",
+  "licensesUrl": "https://github.com/TopazChat/topazchat-player/blob/main/Packages/chat.topaz.player/LICENSE",
+  "documentationUrl": "https://github.com/TopazChat/topazchat-player/blob/main/README.md"
+}
